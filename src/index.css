@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/public/fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('/public/fonts/CormorantGaramond-VariableFont_wght.ttf') format('truetype');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Special Elite';
+  src: url('/public/fonts/SpecialElite-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Caveat';
+  src: url('/public/fonts/Caveat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 500;
+}
+
+/* Main exhibition title */
+.main-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* General paragraphs */
+p {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+.cormorant-italic {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Small labels */
+.label {
+  font-family: 'Special Elite', cursive;
+  letter-spacing: 1px;
+}
+
+/* Handwritten accents */
+.handwritten {
+  font-family: 'Caveat', cursive;
+  font-weight: 500;
+}
