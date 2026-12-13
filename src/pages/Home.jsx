@@ -1,9 +1,11 @@
 import React from 'react'
+import rightArrowWhite from "../assets/right-arrow-white.png"
+import { motion } from 'motion/react'
 
 const Home = () => {
   return (
-    <main className='flex flex-col'>
-      <section className='bg-[#E9DCC1] h-lvh w-full p-3'>
+    <main className='flex flex-col bg-[#E9DCC1]'>
+      <section className=' h-lvh w-full p-3'>
       <header className='flex justify-between w-full text-[#79694D] text-xs md:px-10 px-3 label'>
         <span>✳ THE ARTIST'S MIND</span>
         <span>UNIVERSITY EXHIBITION · 2026</span>
@@ -14,6 +16,15 @@ const Home = () => {
         <p className='handwritten text-xl text-[#79694D]'>Somewhere between memory and imagination...</p>
       </div>
       </section>
+
+      <motion.button className='flex bg-[#813f3c] text-[#F3E5CE] w-25 h-10 label text-xs self-center mb-5 p-2 [clip-path:polygon(0_8%,97%_0,100%_92%,0_100%)] '>WANDER IN <img src={rightArrowWhite} alt="" className='size-3'/></motion.button>
+
+
+
+        {/* footer */}
+    <footer className="flex justify-center items-center text-xs label text-[#DDC9A7] bg-[#302d25] h-[7vh]">
+      <p>THE ARTIST'S MIND ✳ · A UNIVERSITY ART EXHIBITION</p>
+    </footer>
     </main>
   )
 }
